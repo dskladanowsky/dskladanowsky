@@ -12,7 +12,7 @@ Most of my work revolves around **SQL, BigQuery and GCP**, with **Python and Air
 
 I enjoy connecting the technical side with the business side: understanding what people need, checking that the data makes sense, and explaining the results clearly. Whether I'm extending a workflow or tracking down a reporting discrepancy, I like getting to the bottom of a problem.
 
-🤖 I use **Codex and GitHub Copilot** in my workflow, reviewing and testing what they generate. I also enjoy sharing useful tools and approaches with others, especially new or even more new skills to use.
+🤖 I use **Codex and GitHub Copilot** in my workflow, reviewing and testing what they generate. I also enjoy sharing useful tools and approaches with others, especially new skills to use.
 
 📚 I hold the **Google Data Analytics Certificate** — [view credential](https://www.credly.com/badges/d564f34c-2a7c-438e-8583-4662a4e5e6ff/public_url).
 
